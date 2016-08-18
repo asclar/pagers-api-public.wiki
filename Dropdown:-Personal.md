@@ -77,7 +77,7 @@ Religious View
 * Jainism
 * Other
 
-Nationality
+Country
 *	Afghanistan
 *	Argentina
 *	Australia

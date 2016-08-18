@@ -77,80 +77,78 @@ Religious View
 * Other
 
 Nationality
-*	Afghan
-*	American
-*	Argentine
-*	Australian
-*	Belgian
-*	Bolivian
-*	Brazilian
-*	Cambodian
-*	Cameroonian
-*	Canadian
-*	Chilean
-*	Chinese
-*	Colombian
-*	Costa Rican
-*	Cuban
-*	Danish (Dane)
-*	Dominican
-*	Ecuadorian
-*	Egyptian
-*	Salvadorian
-*	English
-*	Estonian
-*	Ethiopian
-*	Finnish
-*	French
-*	German
-*	Ghanaian
-*	Greek
-*	Guatemalan
-*	Haitian
-*	Honduran
-*	Indonesian
-*	Iranian
-*	Irish
-*	Israeli
-*	Italian
-*	Japanese
-*	Jordanian
-*	Kenyan
-*	Laotian
-*	Latvian
-*	Lithuanian
-*	Malaysian
-*	Mexican
-*	Moroccan
-*	Dutch
-*	New Zealander
-*	Nicaraguan
-*	Norwegian
-*	Panamanian
-*	Paraguayan
-*	Peruvian
-*	Filipino
-*	Polish
-*	Portuguese
-*	Puerto Rican
-*	Romanian
-*	Russian
-*	Saudi
-*	Scottish
-*	Korean
-*	Spanish
-*	Swedish
-*	Swiss
-*	Taiwanese
-*	Tajik
-*	Thai
-*	Turkish
-*	Ukrainian
-*	British
-*	Uruguayan
-*	Venezuelan
-*	Vietnamese
-*	Welsh
+*	Afghanistan
+*	Argentina
+*	Australia
+*	Belgium
+*	Bolivia
+*	Brazil
+*	Cambodia
+*	Cameroon
+*	Canada
+*	Chile
+*	China
+*	Colombia
+*	Costa Rica
+*	Cuba
+*	Denmark
+*	Dominican Republic
+*	Ecuador
+*	Egypt
+*	El Salvador
+*	England
+*	Estonia
+*	Ethiopia
+*	Finland
+*	France
+*	Germany
+*	Ghana
+*	Greece
+*	Guatemala
+*	Haiti
+*	Honduras
+*	Indonesia
+*	Iran
+*	Ireland
+*	Israel
+*	Italy
+*	Japan
+*	Jordan
+*	Kenya
+*	Laos
+*	Latvia
+*	Lithuania
+*	Malaysia
+*	Mexico
+*	Morocco
+*	Netherlands
+*	New Zealand
+*	Nicaragua
+*	Norway
+*	Panama
+*	Paraguay
+*	Peru
+*	Philippines
+*	Poland
+*	Portugal
+*	Puerto Rico
+*	Romania
+*	Russia
+*	Saudi Arabia
+*	Scotland
+*	South Korea
+*	Spain
+*	Sweden
+*	Switzerland
+*	Taiwan
+*	Tajikistan
+*	Thailand
+*	Turkey
+*	Ukraine
+*	(The) United Kingdom
+*	(The) United States
+*	Uruguay
+*	Venezuela
+*	Vietnam
+*	Wales
 *	Other
-
-

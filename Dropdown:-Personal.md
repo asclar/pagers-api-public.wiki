@@ -4,6 +4,7 @@ Gender
 
 Marital Status
 * Single
+* Engaged
 * Married
 * Divorced
 * Widowed

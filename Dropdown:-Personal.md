@@ -22,6 +22,7 @@ Education Degree
 
 Nationality
 *	Afghan
+*	American
 *	Argentine
 *	Australian
 *	Belgian
@@ -90,7 +91,6 @@ Nationality
 *	Turkish
 *	Ukrainian
 *	British
-*	American **
 *	Uruguayan
 *	Venezuelan
 *	Vietnamese

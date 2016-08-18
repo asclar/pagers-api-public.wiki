@@ -7,18 +7,74 @@ Marital Status
 * Married
 * Divorced
 * Widowed
+* Other
 
 Occupation
 * Entrepreneur
 * Freelancer
 * Professional
+* Other
+
+Sibling Relation
+* Mother
+* Father
+* Daughter
+* Son
+* Sister
+* Brother
+* Aunt
+* Uncle
+* Niece
+* Nephew
+* Cousin
+* Granddaughter
+* Grandfather
+* Granddaughter
+* Grandson
+* Stepsister
+* Stepbrother
+* Stepdaughter
+* Stepmother
+* Stepfather
+* Stepson
+* Brother-in-law
+* Sister-in-law
+* Son-in-law
+* Mother-in-law
+* Father-in-law
+* Other
 
 Education Degree
 * Undergraduate
-* Associate
 * Bachelor
 * Master
 * Doctoral
+* Other
+
+Zodiac
+* Aries
+* Aquarius
+* Cancer
+* Capricorn
+* Gemini
+* Leo
+* Libra
+* Pisces
+* Sagittarius
+* Scorpio
+* Taurus
+* Virgo
+
+Religious View
+* Christians
+* Muslims
+* Buddhists
+* Hindus
+* Jews
+* Sikhs
+* Baha'is
+* Jainism
+* Other
 
 Nationality
 *	Afghan
@@ -95,4 +151,6 @@ Nationality
 *	Venezuelan
 *	Vietnamese
 *	Welsh
+*	Other
+
 

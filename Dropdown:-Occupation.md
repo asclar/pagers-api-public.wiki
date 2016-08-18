@@ -1,0 +1,3 @@
+* Entrepreneur
+* Freelancer
+* Professional

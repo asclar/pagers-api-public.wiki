@@ -6,8 +6,6 @@ Marital Status
 * Single
 * Engaged
 * Married
-* Divorced
-* Widowed
 * Other
 
 Occupation
@@ -67,14 +65,11 @@ Zodiac
 * Virgo
 
 Religious View
-* Christians
-* Muslims
-* Buddhists
-* Hindus
-* Jews
-* Sikhs
-* Baha'is
-* Jainism
+* Christian
+* Catholic
+* Muslim
+* Buddhist
+* Hindu
 * Other
 
 Country

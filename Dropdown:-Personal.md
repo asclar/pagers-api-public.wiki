@@ -67,7 +67,7 @@ Zodiac
 Religious View
 * Christian
 * Catholic
-* Muslim
+* Moslem
 * Buddhist
 * Hindu
 * Other

@@ -4,6 +4,7 @@ Business Type
 * Limited Liability Company
 * Partnership
 * Sole Proprietorship
+* Non-legal
 
 Industry
 *	Accounting
